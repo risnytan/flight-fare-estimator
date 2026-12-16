@@ -1,0 +1,72 @@
+{
+  "airlines": [
+    "Air Asia",
+    "Air India",
+    "GoAir",
+    "IndiGo",
+    "Jet Airways",
+    "Multiple carriers",
+    "Multiple carriers Premium economy",
+    "SpiceJet",
+    "Trujet",
+    "Vistara",
+    "Vistara Premium economy"
+  ],
+  "sources": [
+    "Banglore",
+    "Chennai",
+    "Delhi",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "destinations": [
+    "Banglore",
+    "Cochin",
+    "Delhi",
+    "Hyderabad",
+    "Kolkata"
+  ],
+  "routes": [
+    "Banglore -> Delhi",
+    "Chennai -> Kolkata",
+    "Delhi -> Cochin",
+    "Kolkata -> Banglore",
+    "Mumbai -> Hyderabad"
+  ],
+  "additional_info": [
+    "No info",
+    "In-flight meal not included",
+    "No check-in baggage included",
+    "Other"
+  ],
+  "stops": [
+    "non-stop",
+    "1 stop",
+    "2 stops",
+    "3 stops",
+    "4 stops"
+  ],
+  "duration_range": [
+    75,
+    2860
+  ],
+  "date_range": [
+    "2019-03-01",
+    "2019-06-27"
+  ],
+  "price_range": [
+    1759,
+    54826
+  ],
+  "metrics": {
+    "MAE": 1168.99,
+    "RMSE": 1558.66,
+    "R2": 0.826,
+    "baseline_MAE": 3291.31,
+    "baseline_R2": -0.026
+  },
+  "training_flights": 8290,
+  "test_flights": 2165,
+  "sklearn_version": "1.9.1",
+  "trained_at": "2026-12-15 21:34"
+}
