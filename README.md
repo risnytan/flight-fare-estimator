@@ -4,7 +4,7 @@ Risny Tan
 
 A Streamlit web app that serves the flight fare regression model from Assignment 1. You enter the flight details shown on a booking screen and the app returns an estimated ticket price in rupees.
 
-**Live app:** _paste your Streamlit Cloud URL here after deploying_
+**Live app:** https://flight-fare-estimator-mcgill-risny.streamlit.app/
 
 ## The model
 
